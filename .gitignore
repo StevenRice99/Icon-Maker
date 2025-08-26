@@ -1,0 +1,18 @@
+# Python cache.
+__pycache__
+
+# Virtual environment.
+venv
+.venv
+
+# JetBrains cache.
+.idea
+
+# VS Code cache.
+.vscode
+
+# Cadence configurations.
+.cadence
+
+# UV lock file.
+uv.lock
